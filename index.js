@@ -26,3 +26,7 @@ app.use('/api',empRoute)
 app.listen(PORT,"0.0.0.0",()=>{
     console.log(`Server started and running ${PORT}`)
 })
+
+app.use('/home',(req,res)=>{
+    res.send("<h1>Welcome to Docker+Mern")
+})
